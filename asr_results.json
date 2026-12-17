@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "model": "faster-whisper small (int8, CPU)",
+    "language": "zh",
+    "total_chars": 82,
+    "total_raw_errors": 8,
+    "total_norm_errors": 2,
+    "raw_cer": 0.098,
+    "norm_cer": 0.024
+  },
+  "results": [
+    {
+      "file": "test1.wav",
+      "reference": "今天天气不错，我们下午去图书馆。",
+      "hypothesis": "今天天氣不錯,我們下午去圖書館",
+      "hypothesis_simplified": "今天天气不错,我们下午去图书馆",
+      "duration": 4.41,
+      "language_probability": 1,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.84,
+          "text": "今天天氣不錯,我們下午去圖書館"
+        }
+      ],
+      "raw_errors": 6,
+      "norm_errors": 0,
+      "chars": 14,
+      "raw_cer": 0.429,
+      "norm_cer": 0.0
+    },
+    {
+      "file": "test2.wav",
+      "reference": "请把小车向前开两米，然后左转。",
+      "hypothesis": "请把小车向前开两米,然后左转",
+      "hypothesis_simplified": "请把小车向前开两米,然后左转",
+      "duration": 4.47,
+      "language_probability": 1,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.8,
+          "text": "请把小车向前开两米,然后左转"
+        }
+      ],
+      "raw_errors": 0,
+      "norm_errors": 0,
+      "chars": 13,
+      "raw_cer": 0.0,
+      "norm_cer": 0.0
+    },
+    {
+      "file": "test3.wav",
+      "reference": "语音识别的准确率受到噪声和口音的影响。",
+      "hypothesis": "语音识别的准确率受到噪声和口音的影响。",
+      "hypothesis_simplified": "语音识别的准确率受到噪声和口音的影响。",
+      "duration": 4.76,
+      "language_probability": 1,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.0,
+          "text": "语音识别的准确率受到噪声和口音的影响。"
+        }
+      ],
+      "raw_errors": 0,
+      "norm_errors": 0,
+      "chars": 18,
+      "raw_cer": 0.0,
+      "norm_cer": 0.0
+    },
+    {
+      "file": "test4.wav",
+      "reference": "四驱小车通过网页遥控，手机连接热点就能操作。",
+      "hypothesis": "四驱小车通过网页遥控,手机连接热点就能操作。",
+      "hypothesis_simplified": "四驱小车通过网页遥控,手机连接热点就能操作。",
+      "duration": 6.0,
+      "language_probability": 1,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "四驱小车通过网页遥控,手机连接热点就能操作。"
+        }
+      ],
+      "raw_errors": 0,
+      "norm_errors": 0,
+      "chars": 20,
+      "raw_cer": 0.0,
+      "norm_cer": 0.0
+    },
+    {
+      "file": "test5.wav",
+      "reference": "二零二六年十二月十七日，气温零下三度。",
+      "hypothesis": "2026年12月17日,气温零下三度",
+      "hypothesis_simplified": "2026年12月17日,气温零下三度",
+      "duration": 5.13,
+      "language_probability": 1,
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.6,
+          "text": "2026年12月17日,气温零下三度"
+        }
+      ],
+      "raw_errors": 2,
+      "norm_errors": 2,
+      "chars": 17,
+      "raw_cer": 0.118,
+      "norm_cer": 0.118
+    }
+  ]
+}
